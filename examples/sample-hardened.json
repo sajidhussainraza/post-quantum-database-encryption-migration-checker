@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "database_estates": [
+    {
+      "id": "database-estate-1",
+      "criticality": "critical",
+      "db_crypto_inventoried": true,
+      "key_wrapping_pqc_ready": true,
+      "backup_encryption_covered": true,
+      "client_driver_support": true,
+      "archive_reencryption_planned": true,
+      "performance_tested": true,
+      "fallback_policy_defined": true,
+      "migration_timeline_documented": true
+    },
+    {
+      "id": "database-estate-2",
+      "criticality": "high",
+      "db_crypto_inventoried": true,
+      "key_wrapping_pqc_ready": true,
+      "backup_encryption_covered": true,
+      "client_driver_support": true,
+      "archive_reencryption_planned": true,
+      "performance_tested": true,
+      "fallback_policy_defined": true,
+      "migration_timeline_documented": true
+    },
+    {
+      "id": "database-estate-3",
+      "criticality": "medium",
+      "db_crypto_inventoried": true,
+      "key_wrapping_pqc_ready": true,
+      "backup_encryption_covered": true,
+      "client_driver_support": true,
+      "archive_reencryption_planned": true,
+      "performance_tested": true,
+      "fallback_policy_defined": true,
+      "migration_timeline_documented": true
+    }
+  ]
+}

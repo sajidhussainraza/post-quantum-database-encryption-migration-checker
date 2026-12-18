@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,database-estate-1,db_crypto_inventoried,Database crypto not inventoried,Unknown TDE and column encryption cannot be migrated.,"Inventory algorithms, keys and encrypted columns.",48.5,D,UNGUARDED
+critical,database-estate-2,key_wrapping_pqc_ready,Key wrapping not PQC-ready,Classical key wrapping exposes every data key at once.,Plan hybrid or ML-KEM key wrapping with your KMS.,48.5,D,UNGUARDED
+critical,database-estate-3,db_crypto_inventoried,Database crypto not inventoried,Unknown TDE and column encryption cannot be migrated.,"Inventory algorithms, keys and encrypted columns.",48.5,D,UNGUARDED
+high,database-estate-1,archive_reencryption_planned,Archive re-encryption not planned,Cold archives stay harvest-now-decrypt-later targets.,Plan re-encryption of long-retention archives.,48.5,D,UNGUARDED
+high,database-estate-1,backup_encryption_covered,Backups not covered,Backups outlive production keys and leak longest.,Include backups and snapshots in migration scope.,48.5,D,UNGUARDED
+high,database-estate-2,client_driver_support,Client driver support unverified,Old drivers reject new TLS and key types silently.,Verify driver and ORM support for PQC options.,48.5,D,UNGUARDED
+high,database-estate-3,archive_reencryption_planned,Archive re-encryption not planned,Cold archives stay harvest-now-decrypt-later targets.,Plan re-encryption of long-retention archives.,48.5,D,UNGUARDED
+high,database-estate-3,backup_encryption_covered,Backups not covered,Backups outlive production keys and leak longest.,Include backups and snapshots in migration scope.,48.5,D,UNGUARDED
+medium,database-estate-1,fallback_policy_defined,Fallback policy not defined,Silent classical fallback removes the protection.,Define and alert on classical-only fallback.,48.5,D,UNGUARDED
+medium,database-estate-2,performance_tested,PQC performance not tested,Larger keys change handshake and storage costs.,Benchmark hybrid modes under production load.,48.5,D,UNGUARDED
+medium,database-estate-3,fallback_policy_defined,Fallback policy not defined,Silent classical fallback removes the protection.,Define and alert on classical-only fallback.,48.5,D,UNGUARDED
+low,database-estate-2,migration_timeline_documented,Migration timeline not documented,Undated database migration slips past retention risk.,"Document phases, owners and dates.",48.5,D,UNGUARDED

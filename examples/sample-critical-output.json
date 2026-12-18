@@ -1,0 +1,221 @@
+{
+  "tool": "post-quantum-database-encryption-migration-checker",
+  "version": "1.0.0",
+  "title": "Post Quantum Database Encryption Migration Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "database-estate-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "database-estate-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "database-estate-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "database-estate-1",
+      "id": "db_crypto_inventoried",
+      "title": "Database crypto not inventoried",
+      "detail": "Unknown TDE and column encryption cannot be migrated.",
+      "fix": "Inventory algorithms, keys and encrypted columns."
+    },
+    {
+      "severity": "critical",
+      "subject": "database-estate-1",
+      "id": "key_wrapping_pqc_ready",
+      "title": "Key wrapping not PQC-ready",
+      "detail": "Classical key wrapping exposes every data key at once.",
+      "fix": "Plan hybrid or ML-KEM key wrapping with your KMS."
+    },
+    {
+      "severity": "critical",
+      "subject": "database-estate-2",
+      "id": "db_crypto_inventoried",
+      "title": "Database crypto not inventoried",
+      "detail": "Unknown TDE and column encryption cannot be migrated.",
+      "fix": "Inventory algorithms, keys and encrypted columns."
+    },
+    {
+      "severity": "critical",
+      "subject": "database-estate-2",
+      "id": "key_wrapping_pqc_ready",
+      "title": "Key wrapping not PQC-ready",
+      "detail": "Classical key wrapping exposes every data key at once.",
+      "fix": "Plan hybrid or ML-KEM key wrapping with your KMS."
+    },
+    {
+      "severity": "critical",
+      "subject": "database-estate-3",
+      "id": "db_crypto_inventoried",
+      "title": "Database crypto not inventoried",
+      "detail": "Unknown TDE and column encryption cannot be migrated.",
+      "fix": "Inventory algorithms, keys and encrypted columns."
+    },
+    {
+      "severity": "critical",
+      "subject": "database-estate-3",
+      "id": "key_wrapping_pqc_ready",
+      "title": "Key wrapping not PQC-ready",
+      "detail": "Classical key wrapping exposes every data key at once.",
+      "fix": "Plan hybrid or ML-KEM key wrapping with your KMS."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-1",
+      "id": "archive_reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold archives stay harvest-now-decrypt-later targets.",
+      "fix": "Plan re-encryption of long-retention archives."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-1",
+      "id": "backup_encryption_covered",
+      "title": "Backups not covered",
+      "detail": "Backups outlive production keys and leak longest.",
+      "fix": "Include backups and snapshots in migration scope."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-1",
+      "id": "client_driver_support",
+      "title": "Client driver support unverified",
+      "detail": "Old drivers reject new TLS and key types silently.",
+      "fix": "Verify driver and ORM support for PQC options."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-2",
+      "id": "archive_reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold archives stay harvest-now-decrypt-later targets.",
+      "fix": "Plan re-encryption of long-retention archives."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-2",
+      "id": "backup_encryption_covered",
+      "title": "Backups not covered",
+      "detail": "Backups outlive production keys and leak longest.",
+      "fix": "Include backups and snapshots in migration scope."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-2",
+      "id": "client_driver_support",
+      "title": "Client driver support unverified",
+      "detail": "Old drivers reject new TLS and key types silently.",
+      "fix": "Verify driver and ORM support for PQC options."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-3",
+      "id": "archive_reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold archives stay harvest-now-decrypt-later targets.",
+      "fix": "Plan re-encryption of long-retention archives."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-3",
+      "id": "backup_encryption_covered",
+      "title": "Backups not covered",
+      "detail": "Backups outlive production keys and leak longest.",
+      "fix": "Include backups and snapshots in migration scope."
+    },
+    {
+      "severity": "high",
+      "subject": "database-estate-3",
+      "id": "client_driver_support",
+      "title": "Client driver support unverified",
+      "detail": "Old drivers reject new TLS and key types silently.",
+      "fix": "Verify driver and ORM support for PQC options."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-1",
+      "id": "fallback_policy_defined",
+      "title": "Fallback policy not defined",
+      "detail": "Silent classical fallback removes the protection.",
+      "fix": "Define and alert on classical-only fallback."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-1",
+      "id": "performance_tested",
+      "title": "PQC performance not tested",
+      "detail": "Larger keys change handshake and storage costs.",
+      "fix": "Benchmark hybrid modes under production load."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-2",
+      "id": "fallback_policy_defined",
+      "title": "Fallback policy not defined",
+      "detail": "Silent classical fallback removes the protection.",
+      "fix": "Define and alert on classical-only fallback."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-2",
+      "id": "performance_tested",
+      "title": "PQC performance not tested",
+      "detail": "Larger keys change handshake and storage costs.",
+      "fix": "Benchmark hybrid modes under production load."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-3",
+      "id": "fallback_policy_defined",
+      "title": "Fallback policy not defined",
+      "detail": "Silent classical fallback removes the protection.",
+      "fix": "Define and alert on classical-only fallback."
+    },
+    {
+      "severity": "medium",
+      "subject": "database-estate-3",
+      "id": "performance_tested",
+      "title": "PQC performance not tested",
+      "detail": "Larger keys change handshake and storage costs.",
+      "fix": "Benchmark hybrid modes under production load."
+    },
+    {
+      "severity": "low",
+      "subject": "database-estate-1",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated database migration slips past retention risk.",
+      "fix": "Document phases, owners and dates."
+    },
+    {
+      "severity": "low",
+      "subject": "database-estate-2",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated database migration slips past retention risk.",
+      "fix": "Document phases, owners and dates."
+    },
+    {
+      "severity": "low",
+      "subject": "database-estate-3",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated database migration slips past retention risk.",
+      "fix": "Document phases, owners and dates."
+    }
+  ]
+}

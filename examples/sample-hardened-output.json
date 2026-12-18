@@ -1,0 +1,28 @@
+{
+  "tool": "post-quantum-database-encryption-migration-checker",
+  "version": "1.0.0",
+  "title": "Post Quantum Database Encryption Migration Checker",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "database-estate-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "database-estate-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "database-estate-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

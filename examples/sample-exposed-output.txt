@@ -1,0 +1,50 @@
+Post Quantum Database Encryption Migration Checker
+==================================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - database-estate-1: 46.0/100 (critical)
+  - database-estate-2: 54.0/100 (high)
+  - database-estate-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] database-estate-1: Database crypto not inventoried
+  Unknown TDE and column encryption cannot be migrated.
+  Fix: Inventory algorithms, keys and encrypted columns.
+[CRITICAL] database-estate-2: Key wrapping not PQC-ready
+  Classical key wrapping exposes every data key at once.
+  Fix: Plan hybrid or ML-KEM key wrapping with your KMS.
+[CRITICAL] database-estate-3: Database crypto not inventoried
+  Unknown TDE and column encryption cannot be migrated.
+  Fix: Inventory algorithms, keys and encrypted columns.
+[HIGH] database-estate-1: Archive re-encryption not planned
+  Cold archives stay harvest-now-decrypt-later targets.
+  Fix: Plan re-encryption of long-retention archives.
+[HIGH] database-estate-1: Backups not covered
+  Backups outlive production keys and leak longest.
+  Fix: Include backups and snapshots in migration scope.
+[HIGH] database-estate-2: Client driver support unverified
+  Old drivers reject new TLS and key types silently.
+  Fix: Verify driver and ORM support for PQC options.
+[HIGH] database-estate-3: Archive re-encryption not planned
+  Cold archives stay harvest-now-decrypt-later targets.
+  Fix: Plan re-encryption of long-retention archives.
+[HIGH] database-estate-3: Backups not covered
+  Backups outlive production keys and leak longest.
+  Fix: Include backups and snapshots in migration scope.
+[MEDIUM] database-estate-1: Fallback policy not defined
+  Silent classical fallback removes the protection.
+  Fix: Define and alert on classical-only fallback.
+[MEDIUM] database-estate-2: PQC performance not tested
+  Larger keys change handshake and storage costs.
+  Fix: Benchmark hybrid modes under production load.
+[MEDIUM] database-estate-3: Fallback policy not defined
+  Silent classical fallback removes the protection.
+  Fix: Define and alert on classical-only fallback.
+[LOW] database-estate-2: Migration timeline not documented
+  Undated database migration slips past retention risk.
+  Fix: Document phases, owners and dates.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
